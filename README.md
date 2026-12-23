@@ -39,12 +39,12 @@ Preprocessing: removed "Not sure", "Skip", "Other" and unreadable files; 192×19
 ![Matches by shape](item_shape.png)
 ![Category overlap](overlap_shape.png)
 
-[Report](Devangi_Prasad_Report.pdf). Video: [YouTube](https://www.youtube.com/watch?v=IxyhM6qfyZQ)
+[Report](Devangi_Prasad_VISUALAIReport). Video: [YouTube](https://www.youtube.com/watch?v=IxyhM6qfyZQ)
 
 ## AI and collaboration disclosure
-| Tool | How it was used | What was checked or modified |
+| Tool | How it was used |  
 |---|---|---|
-| Claude (Anthropic) | Suggested the dataset; 
+| Claude (Anthropic) | Suggested the dataset
 
 
 Collaborators: none.
