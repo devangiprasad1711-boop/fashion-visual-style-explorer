@@ -51,6 +51,7 @@ with gr.Blocks(title="Visual Style Explorer") as demo:
     demo.load(grid, inputs, [g,state])
     g.select(pick, [feat,cats,cols,state], [info,sim])
     photo.change(upload, [photo,feat,cats,cols], matches)
+    for c in (feat, cats, cols): c.change(upload, [photo,feat,cats,cols], matches)
 
 if __name__ == "__main__":
     demo.launch(allowed_paths=["data/thumbs"])
