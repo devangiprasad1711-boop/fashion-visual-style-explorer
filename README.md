@@ -33,11 +33,11 @@ Preprocessing: removed "Not sure", "Skip", "Other" and unreadable files; 192×19
 | Shape | 0.319 |
 
 ## Screenshots
-![Gradio app](figures/app_gradio.png)
-![Streamlit app](figures/app_streamlit.png)
-![Similarity order](figures/similarity.png)
-![Matches by shape](figures/item_shape.png)
-![Category overlap](figures/overlap_shape.png)
+![Gradio app](app_gradio.png)
+![Streamlit app](app_streamlit.png)
+![Similarity order](similarity.png)
+![Matches by shape](item_shape.png)
+![Category overlap](overlap_shape.png)
 
 [Report](Devangi_Prasad_Report.pdf). Video: [YouTube URL]
 
